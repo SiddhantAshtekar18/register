@@ -1,0 +1,11 @@
+{
+  "subdomain": "sidashtekar",
+  "domain": "thedev.me",
+  "email_or_discord": "ashtekarsiddhant@gmail.com",
+  "github_username": "SiddhantAshtekar18",
+  "description": "My introduction page tool game hosted on GitHub Pages",
+  "records": {
+    "CNAME": ["siddhantashtekar18.github.io"]
+  },
+  "proxied": false
+}
